@@ -1,1 +1,1 @@
-# Lixing-Zhang-s-undergraduate-thesis-code
+# Undergraduate-thesis-code-of-Lixing Zhang
